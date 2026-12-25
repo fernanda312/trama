@@ -26,4 +26,5 @@ document.addEventListener('DOMContentLoaded',function(){
    setInterval(function(){if(pausa)return;if(r.scrollLeft+r.clientWidth>=r.scrollWidth-8)r.scrollTo({left:0,behavior:'smooth'});else r.scrollBy({left:254,behavior:'smooth'});},3400);
  });
  document.querySelectorAll('[data-img]').forEach(function(e){e.src=window.IMG[e.dataset.img]||'';});
+ var hv=document.getElementById('heroVideo');if(hv&&window.HERO_VIDEO){hv.poster=window.IMG.heroPoster||'';hv.src=window.HERO_VIDEO;hv.play().catch(function(){});}
 });
