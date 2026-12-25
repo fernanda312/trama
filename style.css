@@ -23,8 +23,8 @@ header.solid .burger,header.pagina .burger{border-color:rgba(30,21,16,.3);backgr
 .menu a:hover{color:var(--gold)}
 .menu .fechar{position:absolute;top:18px;right:20px;background:none;border:1px solid rgba(245,236,223,.4);color:#f5ecdf;width:42px;height:42px;border-radius:50%;font-size:17px;cursor:pointer}
 .menu small{letter-spacing:.3em;font-size:10px;color:var(--gold);margin-bottom:14px}
-.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#1a110b}
-.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#d9a95e}
+.hero>img.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center bottom}
 .hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,11,7,.42),transparent 34%,transparent 55%,rgba(18,11,7,.55))}
 .hero-txt{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:0 20px}
 .hero-txt small{letter-spacing:.18em;font-size:9px;text-transform:uppercase;animation:up 1.1s .2s both}
